@@ -36,6 +36,7 @@ python gesture_mouse.py
 ## 📌 Note
 
 Works best in good lighting conditions.
+Demo: Run the project locally to experience gesture-based cursor control.
 
 ## 👨‍💻 Author
 
