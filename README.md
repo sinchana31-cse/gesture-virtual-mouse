@@ -39,4 +39,4 @@ Works best in good lighting conditions.
 
 ## 👨‍💻 Author
 
-Your Name
+Sinchana
